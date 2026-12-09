@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' file: data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تسعير أفكاري</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band top">
+  <div class="hero">
+    <div class="hero-text">
+      <h1>مرجع تسعير أفكاري</h1>
+      <div class="tagline">
+        <p class="t1">طباعة ثلاثية الأبعاد. <span>واقع حقيقي.</span></p>
+        <p class="t2">نمنح أفكارك شكلاً، ونحوّل خيالك إلى واقع.</p>
+        <p class="t3"><span>إبداع</span> في التصميم، <span>ودقة</span> في التنفيذ، <span>وتفاصيل</span> تصنع الفرق.</p>
+      </div>
+    </div>
+    <div class="hero-logo"><img id="logo" alt="أفكاري"></div>
+  </div>
+  <div class="acts">
+    <button class="btn" id="followB">📞 متابعة <span class="pill" id="followN">0</span></button>
+    <button class="btn" id="repliesB">💬 ردود جاهزة</button>
+    <button class="btn warn" id="incB" hidden>⚠️ أسعار مختلفة <span class="pill" id="incN">0</span></button>
+    <button class="btn" id="checkB" title="الصق صورة العميل وشوف لو اتسعّرت قبل كده">🔍 الصورة دي اتسعّرت قبل كده؟</button>
+    <button class="btn pri" id="addB">+ جديد</button>
+    <button class="btn" id="menuB" aria-haspopup="true">المزيد ▾</button>
+    <div class="menu" id="menu" hidden>
+      <button id="setB">الإعدادات (الرقم، العربون، الرسايل)…</button>
+      <button id="csvB">استيراد أوردرات من الداشبورد (CSV)…</button>
+      <button id="logoB">تغيير اللوجو…</button>
+      <button id="expB">حفظ نسخة احتياطية…</button>
+      <button id="impB">استرجاع نسخة احتياطية…</button>
+      <button id="dirB">فتح فولدر البيانات</button>
+    </div>
+  </div>
+</header>
+
+<nav class="band tabsband">
+  <div class="tabs" id="tabs" role="tablist"></div>
+</nav>
+
+<section class="band" style="padding-top:0">
+  <details class="rules" id="rulesBox">
+    <summary>ملاحظات التاب ده <span class="m">(تقدر تكتب فيها اللي انت عايزه)</span></summary>
+    <textarea id="rules" rows="6"></textarea>
+    <div class="m" id="rulesSt"></div>
+  </details>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="bar">
+    <input id="q" type="search" placeholder="دوّر بالموضوع، العميل، المقاس…  (Ctrl+F)">
+    <select id="sz" aria-label="المقاس"><option value="">كل المقاسات</option></select>
+    <select id="so" aria-label="الترتيب">
+      <option value="d">الأحدث</option><option value="pa">السعر: الأقل</option><option value="pd">السعر: الأعلى</option>
+    </select>
+    <select id="st" aria-label="الحالة"><option value="">كل الحالات</option><option value="quote">استفسارات</option><option value="order">أوردرات</option><option value="lost">مكمّلوش</option></select>
+    <label class="chk small"><input type="checkbox" id="onlyImg"> اللي ليه صورة بس</label>
+    <label class="chk small"><input type="checkbox" id="allTabs"> دوّر في كل التابات</label>
+    <span class="count" id="n"></span>
+    <button class="btn" id="selB">☑️ تحديد</button>
+  </div>
+  <div class="selbar" id="selbar" hidden>
+    <b id="selN">0 متحدد</b>
+    <button class="btn" id="selAll">تحديد الكل</button>
+    <button class="btn" id="selNone">إلغاء التحديد</button>
+    <select id="selTab" aria-label="نقل لتاب"><option value="">نقل لتاب…</option></select>
+    <select id="selSt" aria-label="تغيير الحالة"><option value="">تغيير الحالة…</option><option value="quote">استفسار</option><option value="order">أوردر</option><option value="lost">مكمّلش</option></select>
+    <button class="btn del" id="selDel">🗑️ حذف</button>
+    <button class="btn pri" id="selDone">خلاص</button>
+  </div>
+  <div class="grid" id="g"></div>
+</section>
+
+<dialog id="dlg">
+  <form class="dlg" id="f">
+    <h2 id="dt">جديد</h2>
+    <label>الاسم / الموضوع<input id="fTitle" required></label>
+    <div class="row">
+      <label>السعر (جنيه)<input id="fPrice" inputmode="numeric" required></label>
+      <label>المقاس<input id="fSize" placeholder="40×40"></label>
+    </div>
+    <div class="row">
+      <label>درجة التعقيد
+        <select id="fCx">
+          <option value="1">بسيط (بوستر/بلوكات قليلة)</option>
+          <option value="2" selected>عادي</option>
+          <option value="3">معقد (تفاصيل كتير)</option>
+          <option value="4">معقد جدًا (ألوان وتفاصيل دقيقة)</option>
+        </select>
+      </label>
+      <div class="flags">
+        <label class="chk small"><input type="checkbox" id="fClear"> فيه شفاف</label>
+        <label class="chk small"><input type="checkbox" id="fLed"> فيه ليد</label>
+      </div>
+    </div>
+    <div class="m" id="fCxNote" hidden>درجة التعقيد دي متقدّرة تلقائيًا من السعر القديم. عدّلها لو مش مظبوطة.</div>
+    <div class="suggest" id="sug" hidden></div>
+    <div class="row">
+      <label>العميل<input id="fCust"></label>
+      <label>التاريخ<input id="fDate" type="date"></label>
+    </div>
+    <div class="row">
+      <label>موبايل العميل<input id="fPhone" inputmode="tel" placeholder="01xxxxxxxxx"></label>
+      <label>الحالة<select id="fStatus"><option value="quote">استفسار (خد سعر بس)</option><option value="order">أوردر (اتأكد)</option><option value="lost">مكمّلش</option></select></label>
+    </div>
+    <div class="row">
+      <label>التاب<select id="fTab"></select></label>
+      <label>رقم الأوردر في الداشبورد<input id="fRef" placeholder="MAN000042"></label>
+    </div>
+    <div class="qacts" id="qacts">
+      <button type="button" class="btn" id="qImgB">🧾 عرض سعر (صورة)</button>
+      <button type="button" class="btn" id="qTxtB">📋 عرض سعر (نص)</button>
+      <button type="button" class="btn" id="waB">واتساب</button>
+      <button type="button" class="btn" id="dashB">➡️ انقل للداشبورد</button>
+    </div>
+    <label>ملاحظات (توصيل، ديبوزيت، خامات…)<textarea id="fNotes"></textarea></label>
+    <label>كلمات للبحث<input id="fKeys" placeholder="synapse أعصاب صيدلة"></label>
+    <div>
+      <div class="lbl">الصور</div>
+      <div class="thumbs" id="fImgs"></div>
+      <div class="drop" id="drop">اسحب صورة هنا، أو الصقها (Ctrl+V)، أو
+        <label class="pick">اختار من الجهاز<input type="file" id="fFile" accept="image/*" multiple hidden></label>
+      </div>
+      <div class="similar" id="fSim" hidden></div>
+    </div>
+    <div class="err" id="fErr"></div>
+    <div class="foot">
+      <span style="display:flex;gap:8px"><button type="button" class="btn del" id="delB">حذف</button><button type="button" class="btn" id="dupB">نسخة منه</button></span>
+      <span style="display:flex;gap:8px"><button type="button" class="btn" id="canB">إلغاء</button><button type="submit" class="btn pri" id="saveB">حفظ</button></span>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="chk">
+  <div class="dlg">
+    <h2>الصورة دي اتسعّرت قبل كده؟</h2>
+    <div class="drop big" id="chkDrop" tabindex="0">الصق صورة العميل هنا (Ctrl+V) أو اسحبها، أو
+      <label class="pick">اختارها من الجهاز<input type="file" id="chkFile" accept="image/*" hidden></label>
+    </div>
+    <div class="chkres" id="chkRes"></div>
+    <div class="foot"><span></span><span style="display:flex;gap:8px"><button class="btn" id="chkNew" hidden>سجّلها كمشروع جديد</button><button class="btn" id="chkX">قفل</button></span></div>
+  </div>
+</dialog>
+
+<dialog id="tdlg">
+  <form class="dlg" id="tf">
+    <h2 id="tT">تاب جديد</h2>
+    <label>اسم التاب<input id="tName" required placeholder="مثلاً: شخصيات، ميداليات، هدايا"></label>
+    <div class="err" id="tErr"></div>
+    <div class="foot">
+      <button type="button" class="btn del" id="tDel">حذف التاب</button>
+      <span style="display:flex;gap:8px"><button type="button" class="btn" id="tCan">إلغاء</button><button type="submit" class="btn pri">حفظ</button></span>
+    </div>
+  </form>
+</dialog>
+
+
+<dialog id="fdlg" class="wide"><div class="dlg">
+  <h2>📞 متابعة الاستفسارات</h2>
+  <p class="sub">ناس خدوا سعر ولسه ماأكدوش. ابعتلهم رسالة متابعة، ولو أكدوا حوّلهم أوردر.</p>
+  <label class="chk small"><input type="checkbox" id="fAll"> اعرض القديم كمان (أكتر من ٣ أسابيع)</label>
+  <div class="flist" id="flist"></div>
+  <div class="foot"><span></span><button class="btn" id="fdX">قفل</button></div>
+</div></dialog>
+
+<dialog id="rdlg" class="wide"><div class="dlg">
+  <h2>💬 ردود جاهزة</h2>
+  <p class="sub">دوس «انسخ» والصقها في واتساب. تقدر تعدّل أي رد أو تضيف ردود جديدة.</p>
+  <div class="rlist" id="rlist"></div>
+  <div class="foot"><button class="btn" id="rAdd">+ رد جديد</button><span style="display:flex;gap:8px"><button class="btn pri" id="rSave">حفظ التعديلات</button><button class="btn" id="rX">قفل</button></span></div>
+</div></dialog>
+
+<dialog id="idlg" class="wide"><div class="dlg">
+  <h2>⚠️ نفس التصميم اتسعّر بأسعار مختلفة</h2>
+  <p class="sub">دي صور شبه بعض بنفس المقاس تقريبًا وأسعارها مختلفة. ثبّت سعر واحد عشان تقول نفس السعر لأي حد يبعت نفس التصميم.</p>
+  <div id="ilist"></div>
+  <div class="foot"><span></span><button class="btn" id="iX">قفل</button></div>
+</div></dialog>
+
+<dialog id="sdlg"><form class="dlg" id="sf">
+  <h2>الإعدادات</h2>
+  <div class="row">
+    <label>رقم واتساب أفكاري<input id="sPhone"></label>
+    <label>العربون الافتراضي (جنيه)<input id="sDep" inputmode="numeric"></label>
+  </div>
+  <div class="row">
+    <label>مدة التنفيذ<input id="sDur"></label>
+    <label>الموقع<input id="sSite"></label>
+  </div>
+  <label>الخامات (بتظهر في عرض السعر)<textarea id="sMat"></textarea></label>
+  <label>رسالة المتابعة<textarea id="sFollow" rows="5"></textarea></label>
+  <label>نص عرض السعر<textarea id="sQuote" rows="7"></textarea></label>
+  <div class="m">تقدر تستخدم: {الاسم} {المشروع} {المقاس} {السعر} {العربون} {المدة} {الخامات} {الرقم} {الموقع}</div>
+  <div class="foot"><span></span><span style="display:flex;gap:8px"><button type="button" class="btn" id="sX">إلغاء</button><button class="btn pri">حفظ</button></span></div>
+</form></dialog>
+
+<dialog id="qdlg" class="wide"><div class="dlg">
+  <h2>🧾 عرض السعر</h2>
+  <canvas id="qc" width="1080" height="1350"></canvas>
+  <div class="foot"><span></span><span style="display:flex;gap:8px"><button class="btn" id="qSave">حفظ كصورة…</button><button class="btn pri" id="qCopy">انسخ الصورة</button><button class="btn" id="qX">قفل</button></span></div>
+</div></dialog>
+
+<dialog id="cdlg"><div class="dlg">
+  <h2 id="cT">متأكد؟</h2><p class="sub" id="cTxt"></p>
+  <div class="foot"><button class="btn" id="cNo">لا</button><button class="btn pri danger" id="cYes">أيوه</button></div>
+</div></dialog>
+
+<dialog id="view" class="view"><img id="viewImg" alt=""><button class="btn" id="viewX">قفل</button></dialog>
+
+<div class="toast" id="toast" popover="manual"></div>
+<script src="app.js"></script>
+</body>
+</html>

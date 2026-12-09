@@ -1,0 +1,931 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "date": "2026-12-04",
+   "customer": "+20 10 23103247",
+   "title": "Pharmaceutical Dosage Forms City",
+   "size": "60×50",
+   "price": 7500,
+   "notes": "العميل قال إن جروبه دفع حوالي ٣٠٠٠ قبل كده وطلب خصم. لسه مستني رده.",
+   "keys": "صيدلة pharma dosage",
+   "confirmed": false,
+   "imgs": [
+    "0.jpg"
+   ],
+   "id": "p001"
+  },
+  {
+   "date": "2026-12-03",
+   "customer": "رويدا احمد",
+   "title": "Pharmaceutical Dosage Forms (بالعرض)",
+   "size": "60×50",
+   "price": 7500,
+   "notes": "نفس تصميم Dosage Forms. بعتت كمان مرجع Chemical Reactions عشان يبقى بالعرض.",
+   "keys": "صيدلة pharma dosage chemistry",
+   "confirmed": false,
+   "imgs": [
+    "23.jpg",
+    "24.jpg"
+   ],
+   "id": "p002"
+  },
+  {
+   "date": "2026-12-03",
+   "customer": "Ala'a",
+   "title": "Hospital Isolation Room (Negative Pressure)",
+   "size": "70×50",
+   "price": 7500,
+   "notes": "",
+   "keys": "مستشفى عزل hospital",
+   "confirmed": false,
+   "imgs": [
+    "31.jpg"
+   ],
+   "id": "p003"
+  },
+  {
+   "date": "2026-12-03",
+   "customer": "Sama",
+   "title": "Endocrine Control System, Stress Response",
+   "size": "70×50",
+   "price": 6200,
+   "notes": "جامعة بدر. التوصيل ١٠٠ج. التسليم ١٢/١٢. هتأكد يوم السبت.",
+   "keys": "endocrine هرمونات",
+   "confirmed": false,
+   "imgs": [
+    "32.jpg"
+   ],
+   "id": "p004"
+  },
+  {
+   "date": "2026-12-02",
+   "customer": "Menna",
+   "title": "Bubblzz booth",
+   "size": "40×30",
+   "price": 3800,
+   "notes": "الـ Bubbles مش هتبقى شفافة. اتأكد (ديبوزيت ١٠٠٠ج)، التجمع الأول، ١٠–١٢ يوم.",
+   "keys": "bubbles booth",
+   "confirmed": true,
+   "imgs": [
+    "1.jpg"
+   ],
+   "id": "p005"
+  },
+  {
+   "date": "2026-11-26",
+   "customer": "Malak Mohamed",
+   "title": "Roche Friabilator, Tablet Friability Tester",
+   "size": "50×40",
+   "price": 7200,
+   "notes": "اتأكد (ديبوزيت ٢٠٠٠ج). الاستلام يوم ٢٩.",
+   "keys": "friabilator صيدلة roche",
+   "confirmed": true,
+   "imgs": [
+    "38.jpg"
+   ],
+   "id": "p006"
+  },
+  {
+   "date": "2026-11-22",
+   "customer": "Reem (جروب Orders)",
+   "title": "Equine Hoof, Section 13",
+   "size": "60×60",
+   "price": 6800,
+   "notes": "بدأت بـ٤٠×٤٠ بـ٣٦٠٠ج، والتصميم النهائي اتكبر لـ٦٠×٦٠ بـ٦٨٠٠ج. ديبوزيت ١٥٠٠ج. الجامعة المصرية الصينية.",
+   "keys": "حصان hoof equine بيطري",
+   "confirmed": true,
+   "imgs": [
+    "10.jpg"
+   ],
+   "id": "p007"
+  },
+  {
+   "date": "2026-11-21",
+   "customer": "جروب Orders",
+   "title": "Horse Leg Anatomy",
+   "size": "40×40",
+   "price": 5900,
+   "notes": "الرجل الجزء الخارجي وبعدين الأجزاء الداخلية.",
+   "keys": "حصان horse بيطري",
+   "confirmed": true,
+   "imgs": [
+    "9.jpg"
+   ],
+   "id": "p008"
+  },
+  {
+   "date": "2026-11-09",
+   "customer": "وليد علاء (جروب AFKARII)",
+   "title": "Smart City (ESP32) بإضاءة ليد",
+   "size": "—",
+   "price": 13000,
+   "notes": "فيه فتحات لسلك الليد ومكان شاشة. عربون ٤٠٠٠ج.",
+   "keys": "smart city مدينة ذكية led",
+   "confirmed": true,
+   "imgs": [
+    "6.jpg"
+   ],
+   "id": "p009"
+  },
+  {
+   "date": "2026-11-19",
+   "customer": "marim",
+   "title": "Capas de la Piel / Hair Structure",
+   "size": "40×40",
+   "price": 4400,
+   "notes": "+ التوصيل. اتأكد (ديبوزيت ١٠٠٠ج)، اتسلم في ٣ أيام.",
+   "keys": "جلد skin hair شعر",
+   "confirmed": true,
+   "imgs": [
+    "87.jpg",
+    "92.jpg"
+   ],
+   "id": "p010"
+  },
+  {
+   "date": "2026-11-25",
+   "customer": "(بدون اسم)",
+   "title": "Kidney model (اكتيفيتي للمعمل)",
+   "size": "ارتفاع 35 سم",
+   "price": 4200,
+   "notes": "الكلية لوحدها ٢٥–٢٧ سم. القاعدة والعمود فوم بورد. ١٠–١٢ يوم.",
+   "keys": "كلية kidney",
+   "confirmed": false,
+   "imgs": [
+    "80.jpg"
+   ],
+   "id": "p011"
+  },
+  {
+   "date": "2026-11-22",
+   "customer": "hesham16323",
+   "title": "AAIM Informatics Model (بوستر بلوكات)",
+   "size": "75×50",
+   "price": 2500,
+   "notes": "ولو ٥٠×٥٠ يبقى ٢٣٠٠ج. ٥–٧ أيام.",
+   "keys": "informatics poster بوستر",
+   "confirmed": false,
+   "imgs": [
+    "85.jpg"
+   ],
+   "id": "p012"
+  },
+  {
+   "date": "2026-11-17",
+   "customer": "Mostafa Yousef",
+   "title": "Tendon Deep Reflex (Elbow)",
+   "size": "50×50",
+   "price": 6200,
+   "notes": "",
+   "keys": "tendon reflex عضلات",
+   "confirmed": false,
+   "imgs": [
+    "98.jpg"
+   ],
+   "id": "p013"
+  },
+  {
+   "date": "2026-11-15",
+   "customer": "Chaimaa Ahmed",
+   "title": "The Microscope, Science Grade 5",
+   "size": "40×40",
+   "price": 3600,
+   "notes": "",
+   "keys": "microscope ميكروسكوب مدرسة",
+   "confirmed": false,
+   "imgs": [
+    "74.jpg"
+   ],
+   "id": "p014"
+  },
+  {
+   "date": "2026-11-15",
+   "customer": "Amani",
+   "title": "Civic Sense & Life Skills",
+   "size": "40×40",
+   "price": 3400,
+   "notes": "السعر تقريبي (حوالي).",
+   "keys": "civic مدرسة",
+   "confirmed": false,
+   "imgs": [
+    "79.jpg"
+   ],
+   "id": "p015"
+  },
+  {
+   "date": "2026-11-15",
+   "customer": "Rahma Taha",
+   "title": "Synapse (زي مجسم أفكاري)",
+   "size": "40×40",
+   "price": 3500,
+   "notes": "",
+   "keys": "synapse أعصاب neuro",
+   "confirmed": false,
+   "imgs": [
+    "100.jpg"
+   ],
+   "id": "p016"
+  },
+  {
+   "date": "2026-11-19",
+   "customer": "Rahma Taha",
+   "title": "Enzyme–Substrate (sucrose)",
+   "size": "40×40",
+   "price": 2400,
+   "notes": "",
+   "keys": "enzyme انزيم",
+   "confirmed": false,
+   "imgs": [
+    "101.jpg"
+   ],
+   "id": "p017"
+  },
+  {
+   "date": "2026-11-13",
+   "customer": "Nour Tamer",
+   "title": "Liposome / Drug-delivery sphere",
+   "size": "40×40",
+   "price": 4300,
+   "notes": "",
+   "keys": "liposome صيدلة كرة",
+   "confirmed": false,
+   "imgs": [
+    "105.jpg"
+   ],
+   "id": "p018"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "M.E",
+   "title": "Submarine HMS Vanguard",
+   "size": "40–50 سم",
+   "price": 8000,
+   "notes": "",
+   "keys": "غواصة submarine",
+   "confirmed": false,
+   "imgs": [
+    "60.jpg"
+   ],
+   "id": "p019"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "M.E",
+   "title": "Private jet \"Captain Refaat\"",
+   "size": "40–50 سم",
+   "price": 9700,
+   "notes": "الشكل صعب وتفاصيله وألوانه كتير.",
+   "keys": "طيارة jet plane",
+   "confirmed": false,
+   "imgs": [
+    "62.jpg"
+   ],
+   "id": "p020"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "El",
+   "title": "Ostomy Care & Management",
+   "size": "40×40",
+   "price": 3200,
+   "notes": "ولو ٦٠×٦٠ يبقى ٥٣٠٠ج.",
+   "keys": "ostomy تمريض nursing",
+   "confirmed": false,
+   "imgs": [
+    "66.jpg"
+   ],
+   "id": "p021"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "Rawan Abdelrhim",
+   "title": "Four Levels of Protein Structure",
+   "size": "40×40",
+   "price": 3200,
+   "notes": "",
+   "keys": "protein بروتين",
+   "confirmed": false,
+   "imgs": [
+    "59.jpg"
+   ],
+   "id": "p022"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "عبدالرحمن",
+   "title": "Carbamazepine (drug character)",
+   "size": "40×40",
+   "price": 3200,
+   "notes": "مثال لمشروع شبهه. كان ممكن يتغير.",
+   "keys": "drug دواء صيدلة",
+   "confirmed": false,
+   "imgs": [
+    "54.jpg"
+   ],
+   "id": "p023"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "+20 10 55072899",
+   "title": "Blood Cells (RBC/WBC/Platelets)",
+   "size": "40×30",
+   "price": 2200,
+   "notes": "المنصورة: توصيل ١٥٠ج، أسبوع.",
+   "keys": "blood دم",
+   "confirmed": false,
+   "imgs": [
+    "58.jpg"
+   ],
+   "id": "p024"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "Patrick",
+   "title": "Treatment of Cough",
+   "size": "40×40 (ارتفاع 40–45)",
+   "price": 3200,
+   "notes": "من غير ليد.",
+   "keys": "cough كحة صيدلة",
+   "confirmed": false,
+   "imgs": [
+    "40.jpg"
+   ],
+   "id": "p025"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "Maged",
+   "title": "Ginger Rhizome",
+   "size": "40×40",
+   "price": 2900,
+   "notes": "القطعة لوحدها ٩٥٠ج بدون قاعدة و١١٠٠ج بالقاعدة. ٣ ألوان.",
+   "keys": "ginger زنجبيل نبات pharmacognosy",
+   "confirmed": false,
+   "imgs": [
+    "107.jpg"
+   ],
+   "id": "p026"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "ayaibrahim",
+   "title": "Action Potential",
+   "size": "50×40",
+   "price": 3800,
+   "notes": "",
+   "keys": "action potential أعصاب",
+   "confirmed": false,
+   "imgs": [
+    "111.jpg"
+   ],
+   "id": "p027"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "ayaibrahim",
+   "title": "Neurotransmitter Release at the Synapse",
+   "size": "50×40",
+   "price": 3500,
+   "notes": "",
+   "keys": "synapse neurotransmitter أعصاب",
+   "confirmed": false,
+   "imgs": [
+    "112.jpg"
+   ],
+   "id": "p028"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "Ali Mohamed",
+   "title": "Seeds sizes (Cola, 3–10 سم)",
+   "size": "زي المقاسات المكتوبة",
+   "price": 2750,
+   "notes": "",
+   "keys": "seeds بذور نبات",
+   "confirmed": false,
+   "imgs": [
+    "117.jpg"
+   ],
+   "id": "p029"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "RN/ZAID",
+   "title": "Diabetic Ketoacidosis (DKA)",
+   "size": "60×60",
+   "price": 3900,
+   "notes": "الصور مجسمة. العاشر من رمضان: توصيل ١٠٠ج.",
+   "keys": "dka سكر diabetes تمريض",
+   "confirmed": false,
+   "imgs": [
+    "118.jpg"
+   ],
+   "id": "p030"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "Haneen",
+   "title": "مودل (الصورة مانزلتش)",
+   "size": "40×40",
+   "price": 4600,
+   "notes": "العميل وافق «خلاص تمت».",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p031"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "Dr/Nada Mohamed",
+   "title": "مجسم 3D (من غير صورة)",
+   "size": "40×40",
+   "price": 3500,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p032"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "Amina",
+   "title": "مجسم (الصورة مانزلتش)",
+   "size": "40×40",
+   "price": 2500,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p033"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "Tasneem",
+   "title": "مجسم (الصورة مانزلتش)",
+   "size": "40×40",
+   "price": 3200,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p034"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "yoyaaa",
+   "title": "مجسم (الصورة مانزلتش)",
+   "size": "35×25",
+   "price": 2800,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p035"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "ELMAHDI",
+   "title": "مجسم ارتفاع",
+   "size": "35 سم",
+   "price": 5500,
+   "notes": "ولو ٥٥ سم يبقى ٧٨٠٠ج، من غير إضاءة.",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p036"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "د. جنى عثمان",
+   "title": "مجسم",
+   "size": "50×60",
+   "price": 3900,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p037"
+  },
+  {
+   "date": "2026-11-15",
+   "customer": "Talal Abdelrahman",
+   "title": "مجسم",
+   "size": "60×60",
+   "price": 5300,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p038"
+  },
+  {
+   "date": "2026-11-15",
+   "customer": "Noha Mohamed",
+   "title": "مجسم",
+   "size": "—",
+   "price": 7600,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p039"
+  },
+  {
+   "date": "2026-11-17",
+   "customer": "(بدون اسم)",
+   "title": "مجسم شفاف",
+   "size": "40×40",
+   "price": 6000,
+   "notes": "لازم يبقى شفاف عشان يطلع بنفس الشكل.",
+   "keys": "شفاف",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p040"
+  },
+  {
+   "date": "2026-11-13",
+   "customer": "Omar Fakhry",
+   "title": "Types of Chemical Reactions (NEU, PHC101)",
+   "size": "40×40",
+   "price": 2900,
+   "notes": "نفس التصميم اللي رويدا بعتته كمرجع.",
+   "keys": "chemical reactions كيمياء صيدلة neu",
+   "confirmed": false,
+   "imgs": [
+    "146.jpg"
+   ],
+   "id": "p041"
+  },
+  {
+   "date": "2026-11-15",
+   "customer": "Rawan Maged",
+   "title": "Suspensory Ligament in Horse",
+   "size": "40×40",
+   "price": 4800,
+   "notes": "طب بيطري. اتأكد (ديبوزيت ١٠٠٠ج). مدينة نصر: توصيل ٨٠ج. ١٠ أيام.",
+   "keys": "حصان horse ligament بيطري",
+   "confirmed": true,
+   "imgs": [
+    "130.jpg"
+   ],
+   "id": "p042"
+  },
+  {
+   "date": "2026-11-30",
+   "customer": "Dr/Mennatullah Emad",
+   "title": "Cell + Microscope على قاعدة",
+   "size": "قطعتين 22–24 سم، ارتفاع 22",
+   "price": 9200,
+   "notes": "بيولوجي. كل قطعة ٢٢–٢٤ سم، على قاعدة واحدة.",
+   "keys": "cell microscope خلية ميكروسكوب بيولوجي",
+   "confirmed": false,
+   "imgs": [
+    "133.jpg",
+    "132.jpg"
+   ],
+   "id": "p043"
+  },
+  {
+   "date": "2026-11-13",
+   "customer": "mo",
+   "title": "Liver, Gallbladder & Pancreas",
+   "size": "50×50",
+   "price": 3200,
+   "notes": "شامل كل حاجة. الفيوم: شحن ٢٠٠–٢٥٠ج.",
+   "keys": "كبد liver بنكرياس",
+   "confirmed": false,
+   "imgs": [
+    "145.jpg"
+   ],
+   "id": "p044"
+  },
+  {
+   "date": "2026-11-23",
+   "customer": "ENG Mahmoud Elsherbiny",
+   "title": "Synapse (مجسم أفكاري)",
+   "size": "—",
+   "price": 3800,
+   "notes": "في ٥ أيام عمل (مستعجل).",
+   "keys": "synapse أعصاب neuro",
+   "confirmed": false,
+   "imgs": [
+    "151.jpg"
+   ],
+   "id": "p045"
+  },
+  {
+   "date": "2026-11-14",
+   "customer": "Dr/Badr Mostafa",
+   "title": "Synapse (نفس حجم مجسم أفكاري)",
+   "size": "40×40",
+   "price": 4600,
+   "notes": "سأل كمان عن ٦٠×٦٠.",
+   "keys": "synapse أعصاب neuro",
+   "confirmed": false,
+   "imgs": [
+    "159.jpg"
+   ],
+   "id": "p046"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "Judy",
+   "title": "Higiene Bucal (فكّين بالأسنان)",
+   "size": "كل فك 25 سم",
+   "price": 3200,
+   "notes": "السعر المبدئي ٣٢٠٠ج. بعد التعديلات وتكبير العرض، الباقي اللي اتدفع عند الاستلام كان ٣٥٠٠ج. اتسلم في بدر.",
+   "keys": "اسنان teeth dental فك",
+   "confirmed": true,
+   "imgs": [
+    "162.jpg"
+   ],
+   "id": "p047"
+  },
+  {
+   "date": "2026-11-12",
+   "customer": "Sara Mohamed",
+   "title": "Mechanisms of Antibiotic Resistance",
+   "size": "100×70",
+   "price": 4750,
+   "notes": "السعر اللي اتقال من ٤٥٠٠ لـ٥٠٠٠ج.",
+   "keys": "antibiotic بكتيريا",
+   "confirmed": false,
+   "imgs": [
+    "177.jpg"
+   ],
+   "id": "p048"
+  },
+  {
+   "date": "2026-11-17",
+   "customer": "noraaaaan",
+   "title": "Mitochondrion",
+   "size": "طول 40 سم",
+   "price": 4100,
+   "notes": "",
+   "keys": "mitochondria ميتوكوندريا",
+   "confirmed": false,
+   "imgs": [
+    "189.jpg"
+   ],
+   "id": "p049"
+  },
+  {
+   "date": "2026-11-18",
+   "customer": "noraaaaan",
+   "title": "3D Codon Wheel",
+   "size": "قطر 50 سم",
+   "price": 5600,
+   "notes": "طباعة بلاستيك (مش خشب).",
+   "keys": "codon wheel dna genetics",
+   "confirmed": false,
+   "imgs": [
+    "190.jpg"
+   ],
+   "id": "p050"
+  },
+  {
+   "date": "2026-11-17",
+   "customer": "Mona",
+   "title": "Human Body (أعضاء تتشال وتتركب)",
+   "size": "50×50",
+   "price": 4600,
+   "notes": "كانت عايزاه كرتون أو فل، فاترفض.",
+   "keys": "جسم الانسان human body تمريض",
+   "confirmed": false,
+   "imgs": [
+    "192.jpg"
+   ],
+   "id": "p051"
+  },
+  {
+   "date": "2026-11-17",
+   "customer": "Mona Khalifa",
+   "title": "مجسم",
+   "size": "35×35",
+   "price": 3400,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p052"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "Gehad",
+   "title": "Corona virus (من ملف Sketchfab)",
+   "size": "25×25",
+   "price": 1800,
+   "notes": "بالألوان. البحيرة: توصيل ١٥٠ج. ملف STL تاني وزنه ١١٤١ جرام ووقت طباعته يوم و١٩ ساعة، فاعتذرت عنه.",
+   "keys": "virus فيروس كورونا",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p053"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "Mariomah",
+   "title": "مجسم كبير (أغلبه استيكرز وفوم)",
+   "size": "120×70",
+   "price": 3900,
+   "notes": "أسبوع لـ١٠ أيام.",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p054"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "ماهينور يسرى",
+   "title": "Colon (بلاستيك)",
+   "size": "—",
+   "price": 2100,
+   "notes": "العميلة شافت السعر عالي.",
+   "keys": "قولون colon",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p055"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "Hanaa",
+   "title": "مقلمة",
+   "size": "—",
+   "price": 720,
+   "notes": "بالشكل ٧٢٠ج، العادية لون واحد ٢٥٠ج، وقطعة تانية ٣٥٠ج.",
+   "keys": "مقلمة pencil case منتج",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p056"
+  },
+  {
+   "date": "2026-10-30",
+   "customer": "Mado",
+   "title": "منتج",
+   "size": "—",
+   "price": 650,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p057"
+  },
+  {
+   "date": "2026-10-21",
+   "customer": "Amera",
+   "title": "منتج",
+   "size": "—",
+   "price": 350,
+   "notes": "+ الشحن.",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p058"
+  },
+  {
+   "date": "2026-10-20",
+   "customer": "Neo",
+   "title": "منتج (بدون شمعة)",
+   "size": "—",
+   "price": 290,
+   "notes": "+ مصاريف الشحن.",
+   "keys": "شمعة candle",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p059"
+  },
+  {
+   "date": "2026-11-13",
+   "customer": "ايمي",
+   "title": "مجسم صغير",
+   "size": "24×24",
+   "price": 1400,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p060"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "Hamssa",
+   "title": "مجسم",
+   "size": "40×40",
+   "price": 3500,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p061"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "Ph. Manar Adel",
+   "title": "مجسم",
+   "size": "—",
+   "price": 4800,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p062"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "Abo el3nin",
+   "title": "مجسم",
+   "size": "40×40",
+   "price": 2700,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p063"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "samar",
+   "title": "مجسم",
+   "size": "80×60",
+   "price": 3200,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p064"
+  },
+  {
+   "date": "2026-11-11",
+   "customer": "Eng. Howida Eissa",
+   "title": "مجسم",
+   "size": "60×60",
+   "price": 3500,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p065"
+  },
+  {
+   "date": "2026-11-08",
+   "customer": "Mrs",
+   "title": "مجسم",
+   "size": "—",
+   "price": 5300,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p066"
+  },
+  {
+   "date": "2026-10-27",
+   "customer": "Sofian Ahmed",
+   "title": "مجسم",
+   "size": "—",
+   "price": 2000,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p067"
+  },
+  {
+   "date": "2026-11-26",
+   "customer": "Yosef",
+   "title": "قطعة",
+   "size": "—",
+   "price": 850,
+   "notes": "",
+   "keys": "",
+   "confirmed": false,
+   "imgs": [],
+   "id": "p068"
+  },
+  {
+   "date": "2026-11-09",
+   "customer": "مينا رشاد (جروب AFKARII)",
+   "title": "أوردر صغير",
+   "size": "—",
+   "price": 450,
+   "notes": "",
+   "keys": "",
+   "confirmed": true,
+   "imgs": [],
+   "id": "p069"
+  },
+  {
+   "id": "p070",
+   "date": "2026-10-28",
+   "customer": "قايمة أسعار عامة",
+   "title": "قايمة الأسعار الأساسية اللي بعتها لعميل",
+   "size": "40×40",
+   "price": 3200,
+   "notes": "٤٠×٤٠ = ٣٢٠٠ · ٦٠×٦٠ = ٤٣٠٠ · ٨٠×٨٠ = ٥٢٠٠",
+   "keys": "قايمة اسعار price list",
+   "confirmed": false,
+   "imgs": []
+  }
+ ],
+ "rules": "الخامات: القاعدة والضهر فوم بورد مقوي، المجسمات 3D بلاستيك PLA، والكلام استيكرز.\nبيعلى السعر: الشفاف (٦٠٠٠ج لـ٤٠×٤٠)، الألوان والتفاصيل الكتير (٨٠٠٠–٩٧٠٠ج)، الليد. البوستر المسطح بلوكات بس أرخص (٢٣٠٠–٢٥٠٠ج).\nانتبه: مجسم Synapse بتاع أفكاري اتسعّر ٣٥٠٠ و٣٨٠٠ و٤٦٠٠ج لـ٣ عملاء. ثبّت سعر واحد.\nمدة التنفيذ ١٠–١٢ يوم عمل (المستعجل ٥–٧). الديبوزيت ١٠٠٠–٢٠٠٠ج.\nالتوصيل: بدر والعاشر ١٠٠ج، مدينة نصر ٨٠ج، المنصورة والبحيرة ١٥٠ج، الفيوم ٢٠٠–٢٥٠ج."
+}
